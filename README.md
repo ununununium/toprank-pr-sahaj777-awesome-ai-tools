@@ -3078,6 +3078,7 @@ You can then use our AI engine to generate questions, topics and blog post outli
 
 36. [Suggesty](https://chrome.google.com/webstore/detail/suggesty/hbiphmiliockggpepniplkkfmnhdihjh) 👉 Get human-like answers powered by GPT-3 to your Google searches
 
+11. [Toprank](https://github.com/nowork-studio/toprank) 👉 Open-source Claude Code plugin with 9 SEO and Google Ads skills for audits, schema markup, bid updates, and CMS publishing.
 37. [Typli](https://typli.ai/) 👉 Typli.AI is the next-generator ai writer tool which combines AI content generation, and SEO Assistant, it will help digital marketers generate ai articles
 
 38. [Wizishop](https://wizishop.com/) 👉 Create an ecommerce website and start selling your products online. 15-Day free trial. No credit card required.

@@ -3058,37 +3058,39 @@ You can then use our AI engine to generate questions, topics and blog post outli
 
 26. [NeevaAI](https://neeva.com/) 👉 Did you know 40% of search results are ads? Created by ex-Google execs, Neeva only shows you real results. No ads or affiliate links ever.
 
-27. [Phind](https://phind.com/) 👉 Get instant answers, explanations, and examples for all of your technical questions.
+27. [NotFair](https://github.com/nowork-studio/NotFair) 👉 Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads. Connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP to run audits, keyword research, meta tag rewrites, schema markup, and ad campaign optimisation.
 
-28. [Predict](https://www.neuronsinc.com/predict) 👉 Neurons' Predict can simulate consumer attention on your visual assets in seconds. Pre-test and optimize images and video content with high accuracy.
+28. [Phind](https://phind.com/) 👉 Get instant answers, explanations, and examples for all of your technical questions.
 
-29. [Rewind](https://www.rewind.ai/) 👉 The search engine for your life. Find anything you've seen, said, or heard.
+29. [Predict](https://www.neuronsinc.com/predict) 👉 Neurons' Predict can simulate consumer attention on your visual assets in seconds. Pre-test and optimize images and video content with high accuracy.
 
-30. [Rocket Mode (Mark Copy)](https://www.markcopy.ai/) 👉 Meet Mark Copy AI, your new copywriting assistant. Write 3X faster SEO-friendly content to help you scale your business. Try Mark free for 7 days. No credit card required.
+30. [Rewind](https://www.rewind.ai/) 👉 The search engine for your life. Find anything you've seen, said, or heard.
 
-31. [SaaS GPTers](https://saasgpters.com/) 👉 The largest ChatGPT directory with 500+ resources
+31. [Rocket Mode (Mark Copy)](https://www.markcopy.ai/) 👉 Meet Mark Copy AI, your new copywriting assistant. Write 3X faster SEO-friendly content to help you scale your business. Try Mark free for 7 days. No credit card required.
 
-32. [SEO.ai](https://seo.ai/) 👉 SEO.ai let's you harness the superpowers of world-leading generative artificial intelligence for generating high-quality SEO keyword research and AI copywriting.
+32. [SaaS GPTers](https://saasgpters.com/) 👉 The largest ChatGPT directory with 500+ resources
 
-33. [SEOCopy](https://seocopy.ai/) 👉 SEOCopy.ai is a time-saving tool that allows you to generate new SEO copy or rewrite your website's existing copy using advanced AI.
+33. [SEO.ai](https://seo.ai/) 👉 SEO.ai let's you harness the superpowers of world-leading generative artificial intelligence for generating high-quality SEO keyword research and AI copywriting.
 
-34. [Seowebsearch](https://www.seowebsearch.com/) 👉 Blog Post Generator
+34. [SEOCopy](https://seocopy.ai/) 👉 SEOCopy.ai is a time-saving tool that allows you to generate new SEO copy or rewrite your website's existing copy using advanced AI.
 
-35. [SplashAI](https://www.splashai.art/login) 👉 SplashAI is a Figma plugin, search engine and AI image generator.
+35. [Seowebsearch](https://www.seowebsearch.com/) 👉 Blog Post Generator
 
-36. [Suggesty](https://chrome.google.com/webstore/detail/suggesty/hbiphmiliockggpepniplkkfmnhdihjh) 👉 Get human-like answers powered by GPT-3 to your Google searches
+36. [SplashAI](https://www.splashai.art/login) 👉 SplashAI is a Figma plugin, search engine and AI image generator.
 
-37. [Typli](https://typli.ai/) 👉 Typli.AI is the next-generator ai writer tool which combines AI content generation, and SEO Assistant, it will help digital marketers generate ai articles
+37. [Suggesty](https://chrome.google.com/webstore/detail/suggesty/hbiphmiliockggpepniplkkfmnhdihjh) 👉 Get human-like answers powered by GPT-3 to your Google searches
 
-38. [Wizishop](https://wizishop.com/) 👉 Create an ecommerce website and start selling your products online. 15-Day free trial. No credit card required.
+38. [Typli](https://typli.ai/) 👉 Typli.AI is the next-generator ai writer tool which combines AI content generation, and SEO Assistant, it will help digital marketers generate ai articles
 
-39. [Wordkraft](https://wordkraft.ai/) 👉 Wordkraft AI copywriting and content generator is the perfect solution for content marketers, bloggers, businesses and individuals who wants to boost there business.
+39. [Wizishop](https://wizishop.com/) 👉 Create an ecommerce website and start selling your products online. 15-Day free trial. No credit card required.
 
-40. [Writey AI](https://writey.ai/) 👉 Changing the way content is created. Create content faster with artificial intelligence. Most advanced language A.I.
+40. [Wordkraft](https://wordkraft.ai/) 👉 Wordkraft AI copywriting and content generator is the perfect solution for content marketers, bloggers, businesses and individuals who wants to boost there business.
 
-41. [ZeitPub](https://zeitpub.com/) 👉 Zeitpub | The future of publishing is here
+41. [Writey AI](https://writey.ai/) 👉 Changing the way content is created. Create content faster with artificial intelligence. Most advanced language A.I.
 
-42. [Zevi](https://www.zevi.ai/) 👉 Zevi is an neural search engine for ecommerce brands. It enables website's search and merchandising functionality, improving user experience, and sales performance.
+42. [ZeitPub](https://zeitpub.com/) 👉 Zeitpub | The future of publishing is here
+
+43. [Zevi](https://www.zevi.ai/) 👉 Zevi is an neural search engine for ecommerce brands. It enables website's search and merchandising functionality, improving user experience, and sales performance.
 
 ## 17. <a name='JobCareer'></a>🧑‍💼 Job & Career
 
